@@ -1,0 +1,6 @@
+ns-3*/
+ns-allinone*/
+data/
+.venv/
+__pycache__/
+*.pcap
